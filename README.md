@@ -20,34 +20,67 @@
 
 <br>
 
-<h2 align="center">🛠️ Tech Stack</h2>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,angular,ts,js,html,css,bootstrap,tailwind,mongodb,docker,git,github,java,c,python&theme=dark" />
+## 📞 Contact & Links
+
+* 📫 How to reach me: [boshozaky2017@gmail.com](mailto:boshozaky2017@gmail.com)
+* 👨‍💻 All of my projects are available at: [github.com/bo4o0o](https://github.com/bo4o0o)
+* 💼 Connect with me on: [LinkedIn](https://www.linkedin.com/in/muhammed-walid-2619b4315)
+
+<br>
+
+## 🌐 Connect with Me
+
+<p align="left">
+  <a href="mailto:boshozaky2017@gmail.com"><img src="https://img.shields.io/badge/gmail-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/muhammed-walid-2619b4315"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/bo4o0o"><img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 <br>
 
-<h2 align="center">🎓 Education</h2>
-<p align="center">
+## 🛠️ Skills & Technologies
+
+#### 💻 Programming Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts,java,c,python&theme=dark" />
+</p>
+
+#### 🎨 Frontend Development
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,angular,bootstrap,tailwind&theme=dark" />
+</p>
+
+#### 🗄️ Database
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,postgresql,mysql&theme=dark" />
+</p>
+
+#### ⚙️ Frameworks
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
+</p>
+
+#### 🧰 Other Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,git,github&theme=dark" />
+</p>
+
+<br>
+
+## 🎓 Education
+
+<p align="left">
   <b>Faculty of Computers and Information</b> — Computer Science Student
 </p>
 
 <br>
 
-<h2 align="center">🌱 Currently</h2>
-<p align="center">
+## 🌱 Currently
+
+<p align="left">
   <img src="https://img.shields.io/badge/Learning-Node.js%20Backend-0e75b6?style=for-the-badge&logo=node.js&logoColor=white" />
   <br><br>
   <img src="https://img.shields.io/badge/Collaborate-Open%20Source%20%26%20Projects-0e75b6?style=for-the-badge&logo=github&logoColor=white" />
-</p>
-
-<br>
-
-<h2 align="center">📫 Reach Me</h2>
-<p align="center">
-  <a href="mailto:boshozaky2017@gmail.com"><img src="https://img.shields.io/badge/gmail-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/muhammed-walid-2619b4315"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/bo4o0o"><img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=120&section=footer" width="100%"/>
